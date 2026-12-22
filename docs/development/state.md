@@ -5,11 +5,15 @@
 
 ## Version
 
+**0.3.1** — 2026-12-21: cyrius 6.7.24 and ganita 1.5.1, no source change and the same results.
+
 **0.3.0** — 2026-11-09: a consumable library, `dist/amuzesh.cyr` ([`../audit/2026-11-09-v0.3.0-audit.md`](../audit/2026-11-09-v0.3.0-audit.md)). 0.2.2 was the P(-1) sweep ([`../audit/2026-11-09-audit.md`](../audit/2026-11-09-audit.md)); M0 shipped in 0.1.0 (2026-06-27).
 
 ## Toolchain
 
-- **Cyrius pin**: `6.7.18` (in `cyrius.cyml [package].cyrius`)
+- **Cyrius pin**: `6.7.24` (in `cyrius.cyml [package].cyrius`)
+
+**Pin bumped to `6.7.24` 2026-12-21** (0.3.1), with ganita `1.5.1`. `lib/` is the 124-file snapshot plus tyche.
 
 **Pin bumped to `6.7.18` 2026-11-09** (from `6.7.9`, 0.2.1; unchanged since). `cyrius lib sync --full` re-vendored the whole 6.7.18 snapshot; `lib/` byte-matches it (113 files) and builds with no shadow warning. Suite re-verified green at the new pin.
 
@@ -49,7 +53,7 @@ M0, the classical / shallow-ML floor. Public surface: [`../api.md`](../api.md).
 Direct (declared in `cyrius.cyml`):
 
 - stdlib — string, fmt, alloc, io, vec, str, syscalls, assert, bench, math
-- [ganita](https://github.com/MacCracken/ganita) `1.2.15` — matrix storage (latest tag; the version 6.7.18 bundles)
+- [ganita](https://github.com/MacCracken/ganita) `1.5.1` — matrix storage (latest tag; the version 6.7.24 bundles)
 - [tyche](https://github.com/MacCracken/tyche) `1.2.2` — deterministic PRNG (latest tag)
 
 ## Consumers

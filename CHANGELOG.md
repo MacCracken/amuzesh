@@ -4,6 +4,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-21
+
+### Changed
+
+- **Toolchain: cyrius `6.7.18` → `6.7.24`**, the last 6.7.x release, and **ganita `1.2.15` → `1.5.1`**,
+  its latest release and the copy 6.7.24 bundles. `lib/` is the full 6.7.24 snapshot plus `lib/tyche.cyr` and `cyrius.lock` is regenerated. No source change:
+  `dist/amuzesh.cyr` differs only in its version line, and the suite, the fuzz harness, the M0 gate and the consumer
+  check pass.
+
 ## [0.3.0] - 2026-11-09
 
 **A consumable library.** amuzesh ships as one bundle, `dist/amuzesh.cyr`, which a

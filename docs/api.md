@@ -23,7 +23,7 @@ modules = ["dist/tyche.cyr"]
 
 [deps.amuzesh]
 git = "https://github.com/MacCracken/amuzesh"
-tag = "0.3.0"
+tag = "0.3.1"
 modules = ["dist/amuzesh.cyr"]
 ```
 
